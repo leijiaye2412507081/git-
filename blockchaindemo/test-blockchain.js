@@ -63,8 +63,8 @@ try {
     console.log("(7. 区块验证：");
     const block1 = blockchain.get()[0];
     const block2 = blockchain.get()[1];
-    const isNextBlockValid = blockchain.isValidNextBlock(block1, block2);
-    console.log(`新区块 ${block1.index} 是否有效: ${isNextBlockValid}`);
+    const isNextBlockValid = blockchain.isValidNextBlock(block2, block1);
+    console.log(`新区块 ${block2.index} 是否有效: ${isNextBlockValid}`);
 } catch (err) {
     console.err(err);
 }
